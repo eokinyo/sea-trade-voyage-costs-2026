@@ -1,0 +1,13 @@
+# Source: UNCTAD, Review of Maritime Transport 2026, Chapter I (Table I.2 on page 9, Figure I.1 on page 4, energy trade section on page 22)
+# https://unctad.org/system/files/official-document/rmt2026_en.pdf
+# and UNCTAD press release of 26 November 2026
+# https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty
+# Projected annual percentage change in 2026, volumes (tons) versus distance (ton miles). Values typed in, not scraped.
+# Assumes Strait of Hormuz conditions of the first half of 2026 broadly persist in the second half.
+cargo,tons_pct,ton_miles_pct
+All seaborne trade,0.0,1.5
+Crude oil,-5.4,-4.6
+Oil products,-5.9,-2.9
+LPG,-5.2,5.1
+LNG,1.4,7.5
+Coal,-1.0,0.9

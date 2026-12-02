@@ -1,0 +1,10 @@
+# Source: UNCTAD, Review of Maritime Transport 2026, Chapter III, section B.4 (pages 102 to 104; Figure III.12 on page 103 and text on page 104)
+# https://unctad.org/system/files/official-document/rmt2026_en.pdf
+# and UNCTAD press release of 26 November 2026
+# https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty
+# Simulated change by around the end of 2027, percent. Values typed in, not scraped.
+# Small island developing States exclude Singapore.
+group,fuel_only_price_pct,freight_rates_price_pct,fuel_only_real_income_pct
+World,0.19,0.87,-0.20
+Small island developing States,0.27,1.39,-0.33
+Least developed countries,0.35,1.67,-0.30
